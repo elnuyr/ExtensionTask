@@ -1,0 +1,15 @@
+C:\Users\nesir\source\repos\ExtensionTask\obj\Debug\net8.0\ExtensionTask.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nesir\source\repos\ExtensionTask\obj\Debug\net8.0\ExtensionTask.AssemblyInfoInputs.cache
+C:\Users\nesir\source\repos\ExtensionTask\obj\Debug\net8.0\ExtensionTask.AssemblyInfo.cs
+C:\Users\nesir\source\repos\ExtensionTask\obj\Debug\net8.0\ExtensionTask.csproj.CoreCompileInputs.cache
+C:\Users\nesir\source\repos\ExtensionTask\bin\Debug\net8.0\ExtensionTask.exe
+C:\Users\nesir\source\repos\ExtensionTask\bin\Debug\net8.0\ExtensionTask.deps.json
+C:\Users\nesir\source\repos\ExtensionTask\bin\Debug\net8.0\ExtensionTask.runtimeconfig.json
+C:\Users\nesir\source\repos\ExtensionTask\bin\Debug\net8.0\ExtensionTask.dll
+C:\Users\nesir\source\repos\ExtensionTask\bin\Debug\net8.0\ExtensionTask.pdb
+C:\Users\nesir\source\repos\ExtensionTask\obj\Debug\net8.0\ExtensionTask.dll
+C:\Users\nesir\source\repos\ExtensionTask\obj\Debug\net8.0\refint\ExtensionTask.dll
+C:\Users\nesir\source\repos\ExtensionTask\obj\Debug\net8.0\ExtensionTask.pdb
+C:\Users\nesir\source\repos\ExtensionTask\obj\Debug\net8.0\ExtensionTask.genruntimeconfig.cache
+C:\Users\nesir\source\repos\ExtensionTask\obj\Debug\net8.0\ref\ExtensionTask.dll
+C:\Users\nesir\source\repos\ExtensionTask\obj\Debug\net8.0\ExtensionTask.sourcelink.json
